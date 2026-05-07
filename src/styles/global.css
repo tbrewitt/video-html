@@ -1,0 +1,90 @@
+:root {
+  --bg0: #07080b;
+  --bg1: #0b0c10;
+  --bg2: #0f1218;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel-strong: rgba(255, 255, 255, 0.1);
+  --stroke: rgba(255, 255, 255, 0.1);
+  --stroke-strong: rgba(255, 255, 255, 0.18);
+  --text: rgba(255, 255, 255, 0.92);
+  --text-dim: rgba(255, 255, 255, 0.66);
+  --text-faint: rgba(255, 255, 255, 0.44);
+  --accent: #86efac;
+  --accent2: #60a5fa;
+  --warn: #fb7185;
+  --amber: #fbbf24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+  background: var(--bg0);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.v-root {
+  background: radial-gradient(1200px 900px at 50% 10%, rgba(96, 165, 250, 0.14), transparent 55%),
+    radial-gradient(1200px 900px at 30% 85%, rgba(134, 239, 172, 0.10), transparent 50%),
+    radial-gradient(900px 700px at 85% 65%, rgba(251, 113, 133, 0.10), transparent 52%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+}
+
+.v-grain {
+  position: absolute;
+  inset: -40px;
+  opacity: 0.09;
+  background-image: repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.05) 0px,
+      rgba(255, 255, 255, 0.05) 1px,
+      rgba(0, 0, 0, 0) 2px,
+      rgba(0, 0, 0, 0) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.035) 0px,
+      rgba(255, 255, 255, 0.035) 1px,
+      rgba(0, 0, 0, 0) 2px,
+      rgba(0, 0, 0, 0) 5px
+    );
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.kicker {
+  font-size: 15px;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.h1 {
+  font-size: 60px;
+  letter-spacing: -1px;
+  line-height: 1.02;
+}
+
+.h2 {
+  font-size: 44px;
+  letter-spacing: -0.8px;
+  line-height: 1.05;
+}
+
+.p {
+  font-size: 24px;
+  line-height: 1.22;
+  color: var(--text-dim);
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  letter-spacing: 0.2px;
+}
+

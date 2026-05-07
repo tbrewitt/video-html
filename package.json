@@ -1,0 +1,22 @@
+{
+  "name": "ui-forensics-remotion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render UiForensics out/ui-forensics.mp4 --codec=h264 --audioCodec=aac",
+    "render:prores": "remotion render UiForensics out/ui-forensics-prores.mov --codec=prores",
+    "still": "remotion still UiForensics out/frame.png --frame=0"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}
